@@ -162,7 +162,7 @@ window.closeLoadDataModal = function() { const modal = document.getElementById('
 loadTheme();
 
 (function() {
-    const DEFAULT_EMPLOYEES = ["Майстренко Александр Александрович. Сервисный инженер","Токалов Антон Геннадьевич, старший наладчик оборудования","Чевордаев Сергей Александрович, старший наладчик оборудования","Гец Владислав Олегович, старший наладчик оборудования","Смольянинов Игорь Алексеевич, старший наладчик оборудования"];
+    const DEFAULT_EMPLOYEES = ["Майстренко Александр Александрович. Сервисный инженер","Токалов Антон Геннадьевич, старший наладчик оборудования","Чевордаев Сергей Александрович, старший наладчик оборудования","Гец Владислав Олегович, старший наладчик оборудования","Смольянинов Игорь Алексеевич, старший наладчик оборудования","Климов Иван Игоревич, старший наладчик оборудования","Собакин Дмитрий Сергеевич, механик"];
     let employees = [];
     const STORAGE_EMPLOYEES = 'lubrication_employees_v14';
     function loadEmployees() { try { const saved = localStorage.getItem(STORAGE_EMPLOYEES); employees = saved ? JSON.parse(saved) : [...DEFAULT_EMPLOYEES]; } catch(e) { employees = [...DEFAULT_EMPLOYEES]; } }
